@@ -1,10 +1,39 @@
 ![tIndustry](https://raw.githubusercontent.com/Juan0177/tIndustry/main/docs/img/readme/banner.png)
 
-# Wiki di tIndustry
+# Wiki di <img src="https://raw.githubusercontent.com/Juan0177/tIndustry/main/docs/img/logo.png" alt="tIndustry" height="48">
 
 **tIndustry** è un gioco di logistica industriale ispirato a **Mindustry** e **Tiny Industry**: estrai minerali, portali al CORE sui nastri, fondili in lastre e fili, vendili al Mercato e reinvesti in Ricerca per sbloccare nuovi blocchi.
 
 [Scarica l'ultima versione](https://github.com/Juan0177/tIndustry/releases/latest) · [Sito](https://juan0177.github.io/tIndustry/) · [Codice](https://github.com/Juan0177/tIndustry) · [Novità](https://github.com/Juan0177/tIndustry/blob/main/CHANGELOG.md)
+
+## A che punto siamo
+
+<!-- barra-stato:inizio -->
+**Avanzamento del gioco: 39%** (26 passi fatti su 66, [dettaglio](https://github.com/Juan0177/tIndustry/blob/main/docs/STATO.md))
+
+```text
+███░│████│█░░░│████│█░░░│█░░░│█░░░│██░░│███░│███░│░░░░│░░░░│░░░░│░░░░│███░│███░
+```
+
+| # | Aspetto | Avanzamento | % |
+| --- | --- | --- | --- |
+| 1 | [Fondamenta tecniche](https://github.com/Juan0177/tIndustry/blob/main/docs/ARCHITETTURA.md) | `███████░░░` | 67% (4/6) |
+| 2 | [Costruzione](Costruzione) | `██████████` | 100% (2/2) |
+| 3 | [Logistica](Logistica) | `███░░░░░░░` | 29% (2/7) |
+| 4 | [Produzione](Produzione) | `██████████` | 100% (2/2) |
+| 5 | [Energia](Energia) | `██░░░░░░░░` | 20% (1/5) |
+| 6 | [Mercato ed economia](Mercato-come-una-borsa) | `██░░░░░░░░` | 20% (1/5) |
+| 7 | [Mappe e terreno](Mappe-e-terreno) | `███░░░░░░░` | 33% (2/6) |
+| 8 | [Campagna](Campagna-e-mappe) | `█████░░░░░` | 50% (1/2) |
+| 9 | [Grafica ed effetti](Arte-generata) | `███████░░░` | 67% (2/3) |
+| 10 | [Interfaccia](Interfaccia-e-lingue) | `███████░░░` | 67% (2/3) |
+| 11 | [Drone e tier](https://github.com/Juan0177/tIndustry#stato-e-roadmap) | `░░░░░░░░░░` | 0% (0/4) |
+| 12 | [Liquidi](https://github.com/Juan0177/tIndustry#stato-e-roadmap) | `░░░░░░░░░░` | 0% (0/4) |
+| 13 | [Attacco e difesa](https://github.com/Juan0177/tIndustry#stato-e-roadmap) | `░░░░░░░░░░` | 0% (0/4) |
+| 14 | [Co-op](https://github.com/Juan0177/tIndustry/blob/main/docs/decisioni/0002-sincronizzazione-ibrida.md) | `░░░░░░░░░░` | 0% (0/4) |
+| 15 | [Sito web](Sito-web) | `████████░░` | 80% (4/5) |
+| 16 | [Wiki]() | `████████░░` | 75% (3/4) |
+<!-- barra-stato:fine -->
 
 Il Wiki ha tre parti: una per chi gioca, una per chi lavora sul codice e una con le idee in discussione.
 
