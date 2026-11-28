@@ -4,7 +4,7 @@ Risposte rapide ai problemi più comuni in partita, ricavate da come il gioco fu
 
 ## Perché il nastro non prende gli oggetti dal lato?
 
-Quasi sempre è un **Nastro rinforzato**: prende dagli altri nastri da ogni lato, ma da edifici, sdoppiatori, selezionatori, ponti e incroci **solo da dietro**. Usa un nastro normale (T1, T2, T3) dove vuoi raccogliere dai lati. Un'altra causa: un nastro non prende mai dal nastro che ha **di fronte** (due nastri testa a testa). Vedi [Logistica](Logistica).
+Quasi sempre è un **Nastro rinforzato**: prende dagli altri nastri da ogni lato, ma da edifici, router, selezionatori, ponti e incroci **solo da dietro**. Usa un nastro normale (T1, T2, T3) dove vuoi raccogliere dai lati. Un'altra causa: un nastro non prende mai dal nastro che ha **di fronte** (due nastri testa a testa). Vedi [Logistica](Logistica).
 
 ## Perché il minatore non produce?
 
@@ -22,7 +22,7 @@ Quasi sempre è un **Nastro rinforzato**: prende dagli altri nastri da ogni lato
 
 ## Perché il forno non va più veloce con la corrente?
 
-Il blocco deve **toccare** un generatore acceso, oppure toccare un **nodo** che abbia un generatore acceso nel suo raggio (6 celle il Nodo T1, 10 il Nodo T2). I nodi non si passano la corrente fra loro: ogni nodo deve vedere un generatore. Il generatore deve avere carbone, altrimenti è spento. Se la riserva di energia non basta, il forno torna a bruciare carbone.
+Il blocco deve stare nella **stessa rete** di un generatore acceso: o lo **tocca**, o è collegato con un laser a un nodo (raggio 6 celle il Nodo T1, 10 il Nodo T2, misurato fra i bordi) e i nodi si passano la corrente in catena. Un nodo ha un numero massimo di collegamenti (6 il T1, 10 il T2): clicca il nodo e poi il blocco per collegarlo a mano. Il generatore deve avere carbone, altrimenti è spento. Se la corrente della rete non basta, tutte le sue macchine rallentano insieme; il forno con carbone torna a bruciarlo. Una Batteria aiuta a coprire i buchi (vedi [Energia](Energia)).
 
 ## Perché il drone non finisce il blocco?
 
@@ -37,9 +37,13 @@ L'anteprima rossa con la X ha il motivo scritto in basso:
 | C'è una parete | Spostati, o scavalcala con un ponte |
 | Acqua profonda | Costruisci sull'acqua bassa vicino alle rive, o scavalca con un ponte |
 | Non puoi costruire sul CORE | Spostati di una cella |
-| Cella occupata o non valida | C'è già un blocco, un piano o un cantiere |
+| Cella occupata o non valida | C'è già un blocco, un piano o un cantiere. Un blocco della stessa famiglia si sostituisce piazzandoci sopra solo se sta tutto dentro l'impronta nuova e le altre celle sono libere |
 | Serve il Minatore T2 per il titanio | Sblocca il Minatore T2 nella Ricerca |
 | … bloccato: sbloccalo in Ricerca (T) | Sbloccalo con `T` |
+
+## Come potenzio nastri, minatori e batterie?
+
+Piazza il blocco nuovo **sopra** quello vecchio, come in Mindustry: l'anteprima diventa verde con un doppio contorno e paghi solo la differenza. Vale fra tutti i blocchi logistici 1×1 (non i ponti) e dentro le famiglie minatori, forni, generatori e batterie. Per un'intera linea di nastri fai **doppio clic** su un nastro e scegli il tier nella scheda che compare. Vedi [Costruzione](Costruzione#sostituire-piazzando-sopra).
 
 ## Perché smontando non mi torna niente?
 
@@ -47,7 +51,7 @@ Dal livello 4 della campagna lo smontaggio rimborsa il **50%**, arrotondato per 
 
 ## Perché il selezionatore manda tutto di lato?
 
-Va dritto solo l'oggetto uguale al **filtro** (l'icona al centro); tutti gli altri escono a sinistra o, se la sinistra è piena, a destra. Il filtro si cambia con `C` tenendo il mouse sopra il selezionatore. Si può filtrare Ferro grezzo, Rame grezzo, Lastra di ferro, Filo di rame o Carbone.
+Va dritto solo l'oggetto uguale al **filtro** (l'icona al centro); tutti gli altri escono **a sinistra e a destra alternando** (se un lato non accetta, l'altro). Senza filtro manda proprio tutto ai lati. Il filtro si sceglie col cursore: un **clic** sul selezionatore apre la griglia delle icone, dove si può scegliere qualsiasi oggetto, oppure **Nessuno**. Il selezionatore invertito fa il contrario. Vedi [Logistica](Logistica).
 
 ## Perché il prezzo di vendita è cambiato?
 
@@ -55,7 +59,7 @@ Ogni oggetto ha un prezzo suo che si muove sempre fra il valore base B e 1,6×B,
 
 ## Come metto in pausa?
 
-Non c'è un tasto di pausa. Con il cursore premi `Esc`: si apre la Home, la partita si ferma (e la Continua si salva) finché non premi **Riprendi** o di nuovo `Esc`. Ricerca, Mercato e Campagna invece lasciano scorrere il tempo.
+Premi `Spazio`: la partita si ferma e al centro compare «In pausa»; premilo di nuovo per riprendere. Quello che ordini in pausa (piazzare, smontare, vendere) parte alla ripresa. Anche `Esc` col cursore ferma la partita: si apre la Home (e la Continua si salva) finché non premi **Riprendi** o di nuovo `Esc`. Ricerca, Mercato e Campagna da soli lasciano scorrere il tempo.
 
 ## Vedi anche
 
